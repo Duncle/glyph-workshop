@@ -1,0 +1,4 @@
+interface:
+  display_name: "Glyph Designer"
+  short_description: "Design and review Glyph Workshop font patches"
+  default_prompt: "Use $glyph-designer to prepare patch.json from this Glyph Workshop task."
